@@ -1,0 +1,32 @@
+.nav-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  /* padding: 10px; */
+  background-color: #272727;
+  height: 15vh;
+}
+.website-logo {
+  height: 40px;
+  width: 80px;
+}
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+}
+.nav-link {
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  margin-right: 10px;
+}
+.logout-btn {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  padding: 5px;
+  font-size: 10px;
+  width: 5%;
+}

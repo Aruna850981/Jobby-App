@@ -1,0 +1,20 @@
+.homePage {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  height: 100vh;
+  color: white;
+}
+.heading {
+  padding-left: 30px;
+}
+.para {
+  padding-left: 30px;
+}
+.btn {
+  margin-left: 30px;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  width: 8%;
+  height: 5%;
+}
