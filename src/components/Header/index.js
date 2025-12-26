@@ -15,32 +15,32 @@ const Header = props => {
   }
 
   return (
-    <nav className='nav-header'>
-      <div className='nav-content'>
-        <div className='nav-bar-mobile-logo-container'>
-          <Link to='/'>
+    <nav className="nav-header">
+      <div className="nav-content">
+        <div className="nav-bar-mobile-logo-container">
+          <Link to="/">
             <img
-              className='website-logo'
-              src='https://assets.ccbp.in/frontend/react-js/logo-img.png'
-              alt='website logo'
+              className="website-logo"
+              src="https://assets.ccbp.in/frontend/react-js/logo-img.png"
+              alt="website logo"
             />
           </Link>
 
-          <ul className='nav-bar-mobile-icons-container'>
+          <ul className="nav-bar-mobile-icons-container">
             <li>
-              <Link to='/'>
-                <AiFillHome className='nav-item-mobile-link' />
+              <Link to="/">
+                <AiFillHome className="nav-item-mobile-link" />
               </Link>
             </li>
             <li>
-              <Link to='/jobs'>
-                <BsFillBriefcaseFill className='nav-item-mobile-link' />
+              <Link to="/jobs">
+                <BsFillBriefcaseFill className="nav-item-mobile-link" />
               </Link>
             </li>
             <li>
               <button
-                type='button'
-                className='nav-mobile-btn'
+                type="button"
+                className="nav-mobile-btn"
                 onClick={onClickLogout}
               >
                 <FiLogOut />
@@ -49,30 +49,30 @@ const Header = props => {
           </ul>
         </div>
 
-        <div className='nav-bar-large-container'>
-          <Link to='/'>
+        <div className="nav-bar-large-container">
+          <Link to="/">
             <img
-              className='website-logo'
-              src='https://assets.ccbp.in/frontend/react-js/logo-img.png'
-              alt='website logo'
+              className="website-logo"
+              src="https://assets.ccbp.in/frontend/react-js/logo-img.png"
+              alt="website logo"
             />
           </Link>
-          <ul className='nav-menu'>
-            <li className='nav-menu-item'>
-              <Link to='/' className='nav-link'>
+          <ul className="nav-menu">
+            <li className="nav-menu-item">
+              <Link to="/" className="nav-link">
                 Home
               </Link>
             </li>
 
-            <li className='nav-menu-item'>
-              <Link to='/jobs' className='nav-link'>
+            <li className="nav-menu-item">
+              <Link to="/jobs" className="nav-link">
                 Jobs
               </Link>
             </li>
           </ul>
           <button
-            type='button'
-            className='logout-desktop-btn'
+            type="button"
+            className="logout-desktop-btn"
             onClick={onClickLogout}
           >
             Logout

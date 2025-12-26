@@ -1,0 +1,267 @@
+/* Job Item Details Container */
+.job-item-details-container {
+  padding: 20px;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+
+/* Individual Job Card */
+.job-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Top container: logo, title, rating, location, package */
+.job-title-location-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+/* Logo and title */
+.logo-title-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.comapany-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.title-heading {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 5px 0;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rating-icon {
+  color: #fbbf24; /* gold star */
+}
+
+.rating-heading {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Location and employment type container */
+.location-package-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.location-employee-container {
+  display: flex;
+  gap: 15px;
+}
+
+.location-container,
+.employee-type-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.location-icon,
+.brief-case-icon {
+  color: #0b69ff;
+}
+
+.package-heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+/* Separator line */
+.line {
+  border: 0.5px solid #e2e8f0;
+  margin: 15px 0;
+}
+
+/* Description & Visit link */
+.description-visit-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.description-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.visit-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.visit-heading {
+  color: #0b69ff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.visit-icon {
+  color: #0b69ff;
+}
+
+.description-text {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+.skills-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.skills-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+/* Life at Company */
+.life-at-company-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.life-at-company-description-image-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.life-at-company-description {
+  flex: 1;
+  font-size: 14px;
+  color: #475569;
+}
+
+.life-at-company-image {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Similar Jobs */
+.similar-jobs-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 25px 0 15px 0;
+}
+
+.similar-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Loader */
+.job-item-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+
+/* Failure View */
+.job-item-error-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.job-item-failure-img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.job-item-failure-heading-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.job-item-failure-description {
+  font-size: 14px;
+  color: #475569;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.job-item-failure-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.job-item-failure-button:hover {
+  background-color: #094bb5;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 767px) {
+  .job-title-location-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .location-package-container {
+    align-items: flex-start;
+  }
+
+  .life-at-company-description-image-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .life-at-company-image {
+    width: 100%;
+  }
+}

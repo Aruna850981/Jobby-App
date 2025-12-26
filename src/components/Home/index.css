@@ -1,20 +1,68 @@
-.homePage {
-  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+/* Container for the home page */
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-bg.png'); /* Optional background */
   background-size: cover;
-  height: 100vh;
-  color: white;
+  background-position: center;
+  min-height: calc(100vh - 60px); /* Adjust for header height */
+  padding: 20px;
 }
-.heading {
-  padding-left: 30px;
+
+/* Inner content container */
+.home-content {
+  text-align: center;
+  max-width: 600px;
+  background-color: rgba(255, 255, 255, 0.85); /* Slight transparency */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
-.para {
-  padding-left: 30px;
+
+/* Heading style */
+.home-heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0b69ff;
+  margin-bottom: 20px;
 }
-.btn {
-  margin-left: 30px;
-  background-color: #6366f1;
-  color: white;
+
+/* Description paragraph */
+.home-description {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 30px;
+}
+
+/* Find Jobs button */
+.shop-now-button {
+  background-color: #0b69ff;
+  color: #ffffff;
   border: none;
-  width: 8%;
-  height: 5%;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.shop-now-button:hover {
+  background-color: #0755c5;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 767px) {
+  .home-content {
+    padding: 20px;
+  }
+
+  .home-heading {
+    font-size: 28px;
+  }
+
+  .home-description {
+    font-size: 16px;
+  }
 }

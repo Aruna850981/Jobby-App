@@ -182,6 +182,7 @@ class AboutJobItem extends Component {
     }
     return null
   }
+
   onRetryJobDetailsAgain = () => {
     this.getJobData()
   }

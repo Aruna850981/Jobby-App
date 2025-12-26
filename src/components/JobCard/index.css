@@ -1,239 +1,141 @@
-.CardOfUser {
-  display: flex;
-  flex-direction: column;
-  margin-top: 12px;
-  padding: 12px;
-  height: 240px;
-  width: 270px;
-  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
-  border-radius: 18px;
-  background-size: cover;
-  margin-left: 12px;
-}
-.detailsOfAllJobs {
-  color: #ffffff;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-}
-.BgForDetailsOfJobs {
-  padding: 12px;
-  margin-bottom: 18px;
-  border-radius: 22px;
-  background-color: #121212;
+/* Link wrapper */
+.link-item {
   text-decoration: none;
-  color: #ffffff;
+  color: inherit;
 }
-.flexingData {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  padding: 22px;
-}
-.jobsALlBg {
-  background-color: #000000;
-  color: #ffffff;
-}
-.UserName {
-  color: #6366f1;
-  font-size: 18px;
-}
-.Description {
-  color: #121212;
-}
-.loader-container {
-  background-color: #000000;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-.Ul {
+
+/* Job card container */
+.job-item {
   list-style-type: none;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.AllDataOfItems {
-  width: 100%;
-  margin-top: 18px;
+
+.job-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
 }
-.flexingItemsJobs {
+
+/* Top container for logo, title, and location/package */
+.logo-title-location-container {
   display: flex;
-  background-color: #121212;
-  color: #ffffff;
-}
-.searchBar {
-  margin-left: 32px;
-}
-.inputSearch {
-  width: 300px;
-  height: 32px;
-  padding-right: 22px;
-  background-color: #121212;
-  border: 1px solid whitesmoke;
-  color: #ffffff;
-  border-right-color: #121212;
-  padding-left: 8px;
-  outline: none;
-  border-top-left-radius: 8px;
-  border-bottom-left-radius: 8px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
 }
 
-.ButtonSearch {
-  background-color: darkslategray;
-  color: #ffffff;
-  width: 44px;
-
-  cursor: pointer;
-  padding-top: 8px;
-  padding-bottom: 8px;
-  border-right-color: 1px solid whitesmoke;
-  border: 0px;
-  border-top-right-radius: 8px;
-  border-bottom-right-radius: 8px;
-}
-.SalaryRange {
-  font-size: 18px;
-  padding-left: 43px;
-}
-.Location {
-  font-size: 18px;
-  padding-left: 43px;
-}
-.TypeOfEmploy {
-  font-size: 18px;
-  padding-left: 43px;
-}
-.ProfileSide {
-  width: 500px;
+/* Logo and title container */
+.logo-title-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 
-.DataNot {
-  text-align: center;
+/* Company logo */
+.company-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 6px;
 }
-.loader-container {
-  text-align: center;
+
+/* Title and rating */
+.title-rating-container {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
 }
 
-@media (max-width: 767px) {
-  .CardOfUser {
-    display: flex;
-    flex-direction: column;
-    margin-top: 12px;
-    padding: 12px;
-    height: 200px;
-    width: 94vw;
-    background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
-    border-radius: 18px;
-    background-size: cover;
-    margin-left: 12px;
-    margin-right: 12px;
-  }
-  .detailsOfAllJobs {
-    color: #ffffff;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-  }
-  .BgForDetailsOfJobs {
-    padding: 12px;
-    margin-bottom: 18px;
-    border-radius: 22px;
-    background-color: #121212;
-    text-decoration: none;
-    color: #ffffff;
-  }
-  .flexingData {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 22px;
-  }
-  .jobsALlBg {
-    background-color: #000000;
-    color: #ffffff;
-  }
-  .UserName {
-    color: #6366f1;
-    font-size: 18px;
-  }
-  .Description {
-    color: #121212;
-  }
-  .loader-container {
-    background-color: #000000;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-  }
-  .Ul {
-    list-style-type: none;
-  }
-  .AllDataOfItems {
-    width: 340px;
-    margin-top: 18px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .flexingItemsJobs {
-    display: flex;
-    background-color: #121212;
-    color: #ffffff;
-    flex-direction: column;
-  }
-  .searchBar {
-    margin-left: 32px;
-  }
-  .inputSearch {
-    width: 230px;
-    height: 32px;
-    padding-right: 22px;
-    background-color: #121212;
-    border: 1px solid whitesmoke;
-    color: #ffffff;
-    border-right-color: #121212;
-    padding-left: 8px;
-  }
+.title-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+  color: #1e293b;
+}
 
-  .ButtonSearch {
-    background-color: darkslategray;
-    color: #ffffff;
-    width: 44px;
-    cursor: pointer;
-    padding-top: 8px;
-    padding-bottom: 8px;
-    border-right-color: 1px solid whitesmoke;
-  }
-  .SalaryRange {
-    font-size: 18px;
-    padding-left: 43px;
-  }
-  .TypeOfEmploy {
-    font-size: 18px;
-    padding-left: 43px;
-  }
-  .ProfileSide {
-    width: 360px;
-  }
+.rating-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
 
-  .DataNot {
-    text-align: center;
-    width: 360px;
-  }
-  .noJobs {
-    width: 300px;
-  }
-  .loader-container {
-    text-align: center;
-    display: flex;
+.rating-icon {
+  color: #fbbf24; /* gold star */
+}
+
+.rating-heading {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Location and employment type container */
+.location-package-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* Location and employee type */
+.location-employee-container {
+  display: flex;
+  gap: 15px;
+}
+
+.location-container,
+.employee-type-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #475569;
+  font-size: 14px;
+}
+
+/* Icons */
+.location-icon,
+.brief-case-icon {
+  color: #0b69ff;
+}
+
+/* Package */
+.package-heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+/* Separator line */
+.line {
+  border: 0.5px solid #e2e8f0;
+  margin: 15px 0;
+}
+
+/* Description heading */
+.description-heading {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+/* Description text */
+.description-text {
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 767px) {
+  .logo-title-location-container {
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    align-items: flex-start;
+  }
+  .location-package-container {
+    align-items: flex-start;
   }
 }

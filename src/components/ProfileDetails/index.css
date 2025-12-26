@@ -1,0 +1,56 @@
+.profile-success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+  color: #ffffff;
+  width: 250px;
+  margin: 20px auto;
+}
+
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.profile-heading {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.profile-bio {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.profile-error-view-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.profile-failure-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.profile-failure-button:hover {
+  background-color: #094ab8;
+}
+
+.profile-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+}
